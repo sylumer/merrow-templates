@@ -1,0 +1,6 @@
+{
+  "id": "gantt-basic",
+  "title": "Basic Gantt Chart",
+  "description": "A simple project plan with two sections and dependent tasks.",
+  "tags": ["gantt", "planning", "starter"]
+}

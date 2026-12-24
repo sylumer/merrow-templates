@@ -1,0 +1,6 @@
+{
+  "id": "sequence-basic",
+  "title": "Basic Sequence Diagram",
+  "description": "A simple request/response sequence between two participants.",
+  "tags": ["sequence", "starter"]
+}

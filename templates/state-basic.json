@@ -1,0 +1,6 @@
+{
+  "id": "state-basic",
+  "title": "Basic State Diagram",
+  "description": "A simple state machine with start, running, paused states.",
+  "tags": ["state", "starter"]
+}

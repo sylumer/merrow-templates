@@ -1,0 +1,6 @@
+{
+  "id": "er-basic",
+  "title": "Basic Entity Relationship Diagram",
+  "description": "Customers placing orders containing line items.",
+  "tags": ["er", "database", "starter"]
+}

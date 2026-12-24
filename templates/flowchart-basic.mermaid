@@ -1,0 +1,6 @@
+flowchart TD
+    Start([Start]) --> Decision{Condition?}
+    Decision -->|Yes| ActionA[Do A]
+    Decision -->|No| ActionB[Do B]
+    ActionA --> End([End])
+    ActionB --> End
